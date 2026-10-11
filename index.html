@@ -1,0 +1,268 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For Chinnuuuuu ♥️</title>
+<style>
+*{box-sizing:border-box}
+:root{--pink:#ff6f9f;--deep:#d92f70;--ink:#632c46}
+body{
+  margin:0;min-height:100vh;padding:24px 14px;
+  font-family:"Trebuchet MS",Arial,sans-serif;color:var(--ink);
+  background:linear-gradient(135deg,#fff6fa,#ffdce9,#fff0f6);
+  overflow-x:hidden
+}
+main{width:min(720px,100%);margin:auto;position:relative}
+.card{
+  background:rgba(255,255,255,.88);padding:clamp(22px,5vw,40px);
+  border-radius:28px;box-shadow:0 15px 45px #d65b8b24;
+  border:1px solid white;margin-top:18px
+}
+.center{text-align:center}
+h1{font-size:clamp(2.5rem,9vw,4.5rem);color:var(--deep);margin:10px 0}
+h2{color:var(--deep)}
+p{line-height:1.65}
+.heart{font-size:54px;animation:beat 1.2s infinite}
+@keyframes beat{50%{transform:scale(1.13)}}
+.hidden{display:none!important}
+button,.link{
+  border:0;border-radius:999px;padding:14px 22px;font-size:1rem;
+  font-weight:bold;cursor:pointer;text-decoration:none;display:inline-block;
+  transition:.2s
+}
+button:hover,.link:hover{transform:translateY(-2px)}
+.primary{background:linear-gradient(120deg,#ff8db5,#e83d7d);color:white}
+.secondary{background:#ffe2ed;color:#b32960}
+.button-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+#noBtn{position:relative}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin:22px 0}
+.field{display:flex;flex-direction:column;gap:8px}
+.full{grid-column:1/-1}
+label{font-weight:bold}
+input,textarea{
+  width:100%;padding:13px;border:1px solid #efb1c8;border-radius:13px;
+  font:inherit;background:white;color:var(--ink)
+}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{padding:10px 13px;background:#fff0f6;border:1px solid #f2b4cc;color:var(--ink)}
+.chip.active{background:var(--deep);color:white}
+.hint,.tiny{font-size:.87rem;color:#95677b}
+.message{padding:18px;background:#fff3f8;border:1px dashed #ed8bb0;border-radius:18px}
+.form-card{background:#fff4f8;border-radius:22px;padding:20px;margin-top:22px}
+.qr{width:min(210px,100%);display:block;margin:15px auto;border-radius:12px}
+.form-link{overflow-wrap:anywhere;color:var(--deep);font-weight:bold}
+footer{text-align:center;padding:25px 5px;color:#a35478}
+.floating{position:fixed;bottom:-35px;pointer-events:none;animation:rise linear forwards;z-index:-1}
+@keyframes rise{to{transform:translateY(-110vh) rotate(30deg);opacity:0}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.card{border-radius:22px}}
+</style>
+</head>
+<body>
+<main>
+  <p class="center">♡ A little surprise, made with love ♡</p>
+
+  <section class="card center" id="welcome">
+    <div class="heart">💗</div>
+    <p>To my favourite person...</p>
+    <h1>Chinnuuuuu ♥️</h1>
+    <h2>Do you like me? 🥹</h2>
+    <p>My heart is hoping you already know the answer. 💕</p>
+    <div class="button-row">
+      <button class="primary" id="yesBtn">YESSS 💖</button>
+      <button class="secondary" id="noBtn">No 🙈</button>
+    </div>
+  </section>
+
+  <section class="card hidden" id="planner">
+    <div class="center">
+      <div class="heart">🌷</div>
+      <h2>YAYYYYY! IT'S A DATE! 💞</h2>
+      <p>Let's plan our special day, Chinnuuuuu!</p>
+    </div>
+
+    <form id="dateForm">
+      <div class="grid">
+        <div class="field">
+          <label for="date">Our date 📅</label>
+          <input id="date" type="date" required>
+        </div>
+        <div class="field">
+          <label for="time">What time? ⏰</label>
+          <input id="time" type="time" required>
+        </div>
+        <div class="field full">
+          <label>Choose our date vibe 💗</label>
+          <div class="chips">
+            <button type="button" class="chip active" data-type="Restaurant">🍝 Restaurant</button>
+            <button type="button" class="chip" data-type="Bar & Restaurant">🍹 Bar & Restaurant</button>
+            <button type="button" class="chip" data-type="Cafe">☕ Cafe</button>
+            <button type="button" class="chip" data-type="Night Out">🌃 Night Out</button>
+            <button type="button" class="chip" data-type="Movie">🎬 Movie</button>
+          </div>
+          <input id="type" type="hidden" value="Restaurant">
+        </div>
+        <div class="field full">
+          <label for="place">Any place in mind? ✨</label>
+          <input id="place" placeholder="A cute cafe, restaurant, or surprise...">
+        </div>
+        <div class="field full">
+          <label for="notes">Any little wishes? 💌</label>
+          <textarea id="notes" rows="3" placeholder="Food cravings, movie choice, anything you want..."></textarea>
+        </div>
+      </div>
+      <p class="hint">Once you've chosen everything, continue to the Google Form to send your date preferences. 💕</p>
+      <div class="button-row">
+        <button class="primary" type="submit">Continue to our date 💌</button>
+      </div>
+    </form>
+  </section>
+
+  <section class="card center hidden" id="final">
+    <div class="heart">🥹💗</div>
+    <h2>OUR DATE IS ALMOST OFFICIAL!!</h2>
+
+    <div class="message">
+      <strong>Awww Chinnuuuuu ♥️, your date is officially planned! 🥹💗 I'll be waiting to make the sweetest memories with you. LET'S GOOOOO!</strong>
+    </div>
+
+    <div class="message" id="summary" style="text-align:left;margin-top:16px"></div>
+
+    <h2 style="margin-top:28px">One little last step, my love 💌</h2>
+    <p>Please submit your choices in this Google Form. After you press Submit, a special romantic quote will appear for you. 💗</p>
+
+    <div class="form-card">
+      <div class="heart">💌</div>
+      <h2>Our Date Form</h2>
+      <p>Just one little form between us and our special day! 🥹</p>
+      <img class="qr" id="formQR" alt="QR code for our Google Form">
+      <a class="link form-link"
+         href="https://forms.gle/qYQ1vBex3JpWCNw17"
+         target="_blank" rel="noopener noreferrer">
+         Open our Google Form ↗
+      </a>
+      <p class="tiny">If the QR code doesn't load, tap the link above.</p>
+    </div>
+
+    <div class="button-row">
+      <button class="secondary" id="copyBtn">Copy date plan 📋</button>
+      <button class="primary" id="changeBtn">Change choices 💗</button>
+    </div>
+  </section>
+
+  <footer>Made with all my heart, just for Chinnuuuuu ♥️ ✨</footer>
+</main>
+
+<script>
+const welcome = document.getElementById("welcome");
+const planner = document.getElementById("planner");
+const finalScreen = document.getElementById("final");
+const noBtn = document.getElementById("noBtn");
+let planText = "";
+
+document.getElementById("yesBtn").addEventListener("click", () => {
+  welcome.classList.add("hidden");
+  planner.classList.remove("hidden");
+  planner.scrollIntoView({behavior:"smooth"});
+});
+
+// Playful NO button; no warning message is shown.
+function moveNo() {
+  noBtn.style.position = "fixed";
+  noBtn.style.zIndex = "10";
+  noBtn.style.left = Math.max(5, Math.random() *
+    (window.innerWidth - noBtn.offsetWidth - 10)) + "px";
+  noBtn.style.top = Math.max(5, Math.random() *
+    (window.innerHeight - noBtn.offsetHeight - 10)) + "px";
+}
+noBtn.addEventListener("mouseenter", moveNo);
+noBtn.addEventListener("touchstart", e => {
+  e.preventDefault();
+  moveNo();
+}, {passive:false});
+noBtn.addEventListener("click", moveNo);
+
+// Date-type choices
+document.querySelectorAll(".chip").forEach(button => {
+  button.addEventListener("click", () => {
+    document.querySelectorAll(".chip").forEach(b => b.classList.remove("active"));
+    button.classList.add("active");
+    document.getElementById("type").value = button.dataset.type;
+  });
+});
+
+function safe(text) {
+  return String(text).replace(/[&<>"']/g, c => ({
+    "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+  })[c]);
+}
+
+document.getElementById("dateForm").addEventListener("submit", event => {
+  event.preventDefault();
+
+  const rawDate = document.getElementById("date").value;
+  const date = new Date(rawDate + "T12:00:00").toLocaleDateString(undefined, {
+    weekday:"long",year:"numeric",month:"long",day:"numeric"
+  });
+  const time = document.getElementById("time").value;
+  const type = document.getElementById("type").value;
+  const place = document.getElementById("place").value.trim() || "A surprise place ✨";
+  const notes = document.getElementById("notes").value.trim() || "Just us making memories 💗";
+
+  planText =
+`Chinnuuuuu Date Plan 💗
+Date: ${date}
+Time: ${time}
+Date type: ${type}
+Place: ${place}
+Notes: ${notes}`;
+
+  document.getElementById("summary").innerHTML =
+    `<strong>Our little plan 💕</strong><p>
+    <b>Date:</b> ${safe(date)}<br>
+    <b>Time:</b> ${safe(time)}<br>
+    <b>Date type:</b> ${safe(type)}<br>
+    <b>Place:</b> ${safe(place)}<br>
+    <b>Notes:</b> ${safe(notes)}</p>`;
+
+  planner.classList.add("hidden");
+  welcome.classList.add("hidden");
+  finalScreen.classList.remove("hidden");
+  finalScreen.scrollIntoView({behavior:"smooth"});
+});
+
+const formURL = "https://forms.gle/qYQ1vBex3JpWCNw17";
+document.getElementById("formQR").src =
+  "https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=" +
+  encodeURIComponent(formURL);
+
+document.getElementById("copyBtn").addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText(planText);
+    document.getElementById("copyBtn").textContent = "Copied! 💗";
+  } catch {
+    window.prompt("Copy your date plan:", planText);
+  }
+});
+
+document.getElementById("changeBtn").addEventListener("click", () => {
+  finalScreen.classList.add("hidden");
+  planner.classList.remove("hidden");
+  planner.scrollIntoView({behavior:"smooth"});
+});
+
+// Floating hearts
+for (let i = 0; i < 18; i++) {
+  const heart = document.createElement("span");
+  heart.className = "floating";
+  heart.textContent = ["♥","♡","💗","✦"][i % 4];
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = 14 + Math.random() * 22 + "px";
+  heart.style.animationDuration = 8 + Math.random() * 12 + "s";
+  heart.style.animationDelay = -Math.random() * 15 + "s";
+  document.body.appendChild(heart);
+}
+</script>
+</body>
+</html>
